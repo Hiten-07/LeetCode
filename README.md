@@ -500,6 +500,7 @@
 | [0202-happy-number](https://github.com/Hiten-07/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Hiten-07/LeetCode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Hiten-07/LeetCode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Hiten-07/LeetCode/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/Hiten-07/LeetCode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Hiten-07/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Hiten-07/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -852,4 +853,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Hiten-07/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Hiten-07/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
